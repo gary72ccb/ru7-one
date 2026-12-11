@@ -13,3 +13,13 @@ Thumbs.db
 
 # 本地备份
 .bak/
+api/**
+!api/_*.js
+!api/alpha.js
+!api/binance.js
+!api/oi.js
+!api/coinglass.js
+!api/coinank.js
+!api/whale.js
+!api/hl.js
+!api/trending.js
